@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "CleanLink Privacy Guard",
+  "version": "1.0",
+  "description": "Strips tracking parameters from URLs and reports blocked trackers.",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "webNavigation",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CleanLink Privacy Guard"
+  }
+}

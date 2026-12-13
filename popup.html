@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CleanLink Privacy Guard</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>CleanLink</h1>
+      <p class="subtitle">URL Tracker Stripper</p>
+    </div>
+    <label class="switch" title="Toggle protection">
+      <input type="checkbox" id="toggle-enabled" checked />
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <section class="stats-grid">
+    <div class="stat-box">
+      <span class="stat-label">This Tab</span>
+      <span class="stat-value" id="tab-count">0</span>
+    </div>
+    <div class="stat-box">
+      <span class="stat-label">Total Blocked</span>
+      <span class="stat-value" id="total-count">0</span>
+    </div>
+  </section>
+
+  <section class="details">
+    <h2>Stripped on Current Page</h2>
+    <div id="stripped-list" class="pill-container">
+      <span class="empty-msg">No tracking parameters detected.</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span id="status-text">Protection active</span>
+    <button id="reset-btn" class="reset-btn">Reset Stats</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
